@@ -1,0 +1,43 @@
+# Twitter Trend Analysis - Report
+
+## The group
+
+Max Koppatz
+Tuukka Paukkunen
+Markus Tuominen
+
+## What the application does
+
+A hashtag is given as an input for the application. It searches 100 newest tweets with that hashtag in English from Twitter's API. It does sentiment classification of the tweets to two classes: positive tweets and negative tweets.
+
+## The application under the hood
+
+Source code can be found from [Github](https://github.com/tuukkapa/DS-TTA).
+
+### Training the Convolutional Neural Network
+
+A convolutional neural network (CNN) is trained to classify tweets as "positive" or "negative". For the training we used a sentiment analysis dataset collected from Ibrahim Naji's blog (Ibrahim Naji, 22.9.2012, para. 4). That dataset contains 1 578 627 classified tweets. The tweets in that dataset are marked as 1 for positive sentiment and 0 for negative sentiment.
+
+We reached 85% tweet classification accuracy with our CNN.
+
+### Classifying tweets
+
+#### Fetching and cleaning tweets
+
+We use tweepy for connecting to Twitter's API and collecting the raw tweet texts. After fetching the tweets any clutter is removed from the tweets. Clutter here means all stopwords, linebreaks, special characters (such as emojis or pictographs), URLs, images or "RT" words (meaning "Retweet"). After the preprocessing the tweets are tokenized and stored in a dataframe.
+
+#### Analyzing the tweets and visualizing the results
+
+The trained CNN classifies the tweets from the given dataframe as positive or negative. Visualizer forms a wordcloud from the words in tweets. It also creates a bar chart to show the proportions of good and bad tweets from the selected hashtag.
+
+### Usage of the application
+
+Download the python scripts from the website. *Please note: you need to get your own API keys to Twitter's API and store them in credentials.py.*
+
+Run at terminal: `python main.py #myhashtag`
+
+Place the hashtag to be searched in place of #myhashtag.
+
+## Sources
+
+Ibrahim Naji. (22.9.2012). Twitter Sentiment Analysis Training Corpus (Dataset). Retrieved from http://thinknook.com/twitter-sentiment-analysis-training-corpus-dataset-2012-09-22/.
