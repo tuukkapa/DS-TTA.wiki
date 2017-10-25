@@ -42,9 +42,7 @@ Bar chart
 
 Download the python scripts from the website. *Please note: you need to get your own API keys to Twitter's API and store them in credentials.py.*
 
-Run at terminal: `python main.py #myhashtag`
-
-Place the hashtag to be searched in place of #myhashtag.
+Run at terminal: TODO
 
 ## Sources
 
