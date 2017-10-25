@@ -36,7 +36,7 @@ The trained CNN classifies the tweets from the given dataframe as positive or ne
 
 **Bar chart**
 
-![barplot](https://user-images.githubusercontent.com/7347109/32016250-13ffb0ae-b9cc-11e7-87e6-e9e7894c8188.png)
+![barplot](https://user-images.githubusercontent.com/7347109/32017535-af20ef5a-b9cf-11e7-9e6a-9fb7c62597b2.png)
 
 ### Usage of the application
 
