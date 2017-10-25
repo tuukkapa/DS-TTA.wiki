@@ -30,12 +30,13 @@ We use tweepy for connecting to Twitter's API and collecting the raw tweet texts
 
 The trained CNN classifies the tweets from the given dataframe as positive or negative. Visualizer forms a wordcloud from the words in tweets. It also creates a bar chart to show the proportions of good and bad tweets from the selected hashtag.
 
-> Wordcloud
+**Wordcloud**
 
 ![wordcloud](https://user-images.githubusercontent.com/7347109/32016254-17d21758-b9cc-11e7-95de-5393d79cbc21.png)
 
+**Bar chart**
+
 ![barplot](https://user-images.githubusercontent.com/7347109/32016250-13ffb0ae-b9cc-11e7-87e6-e9e7894c8188.png)
-* Bar chart
 
 ### Usage of the application
 
