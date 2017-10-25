@@ -2,9 +2,9 @@
 
 ## The group
 
-Max Koppatz
-Tuukka Paukkunen
-Markus Tuominen
+* Max Koppatz
+* Tuukka Paukkunen
+* Markus Tuominen
 
 ## What the application does
 
