@@ -10,6 +10,10 @@
 
 A hashtag is given as an input for the application. It searches 100 newest tweets with that hashtag in English from Twitter's API. It does sentiment classification of the tweets to two classes: positive tweets and negative tweets.
 
+### The added value
+
+Social media presence is vital for any modern company or community. Hashtags are in big role in communication on social media. Our Twitter trend analysis gives a tool to get a feeling of the sentiment climate around certain hashtags.
+
 ## The application under the hood
 
 Source code can be found from [Github](https://github.com/tuukkapa/DS-TTA).
@@ -36,7 +40,7 @@ The trained CNN classifies the tweets from the given dataframe as positive or ne
 
 **Bar chart**
 
-![results](https://user-images.githubusercontent.com/7347109/32067313-6ef8f136-ba8b-11e7-83eb-bf3b0f1d49b1.png)
+![results](https://user-images.githubusercontent.com/7347109/32067407-c81157c2-ba8b-11e7-8432-ed93988ae74d.png)
 
 ### Usage of the application
 
