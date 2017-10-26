@@ -42,7 +42,11 @@ The trained CNN classifies the tweets from the given dataframe as positive or ne
 
 Download the python scripts from Github. *Please note: you need to get your own API keys to [Twitter API](https://apps.twitter.com) and store them in credentials.py as following variables: consumer_key, consumer_secret, access_token_key and access_token_secret.*
 
-Run at terminal: TODO
+Run at terminal: `python3 main.py process -q hashtag`
+
+Hashtag is the hashtag from which you want to search tweets. Write the hashtag without hash sign (#). For instance, to process the default amount (100) of newest tweets from hashtag #datascience, write at terminal:
+
+`python3 main.py process -q datascience`
 
 ## Sources
 
