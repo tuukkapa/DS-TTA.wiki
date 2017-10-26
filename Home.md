@@ -32,11 +32,11 @@ The trained CNN classifies the tweets from the given dataframe as positive or ne
 
 **Wordcloud**
 
-![wordcloud](https://user-images.githubusercontent.com/7347109/32016254-17d21758-b9cc-11e7-95de-5393d79cbc21.png)
+![datascience_cloud](https://user-images.githubusercontent.com/7347109/32067315-70a8477a-ba8b-11e7-90ce-0188a9de3ca3.png)
 
 **Bar chart**
 
-![barplot](https://user-images.githubusercontent.com/7347109/32017535-af20ef5a-b9cf-11e7-9e6a-9fb7c62597b2.png)
+![results](https://user-images.githubusercontent.com/7347109/32067313-6ef8f136-ba8b-11e7-83eb-bf3b0f1d49b1.png)
 
 ### Usage of the application
 
