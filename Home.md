@@ -98,15 +98,15 @@ Connecting to Twitter API was very easy using Tweepy. It was surprising how much
 
 From the results we learned that if something is discussed using a hashtag, usually the tone of the discussion is quite positive. Even hashtag #trump or #putin didn't receive too many negative tweets. Seems like hashtags are more usually used in positive context than negative.
 
-![putin_cloud](https://user-images.githubusercontent.com/7347109/32105598-af6cd89e-bb31-11e7-99b1-d36c44c84e1b.png)
+![putin_cloud](https://user-images.githubusercontent.com/7347109/32112071-f0d6b364-bb44-11e7-8d12-8f4790db4987.png)
 
 **Word cloud for #putin**
 
-![putin_cloud](https://user-images.githubusercontent.com/7347109/32112071-f0d6b364-bb44-11e7-8d12-8f4790db4987.png)
+![trump_cloud](https://user-images.githubusercontent.com/7347109/32112069-ef32f37e-bb44-11e7-880c-4e1695e0de1c.png)
 
 **Word cloud for #trump**
 
-![trump_cloud](https://user-images.githubusercontent.com/7347109/32112069-ef32f37e-bb44-11e7-880c-4e1695e0de1c.png)
+![trumpputinresults](https://user-images.githubusercontent.com/7347109/32112052-e54132b8-bb44-11e7-90c1-42f588bd6600.png)
 
 **Bar chart showing sentiment classification for #trump and #putin**
 
