@@ -6,13 +6,28 @@
 * Tuukka Paukkunen
 * Markus Tuominen
 
-## What the application does
+## Project plan
 
-A hashtag is given as an input for the application. It searches 100 newest tweets with that hashtag in English from Twitter's API. It does sentiment classification of the tweets to two classes: positive tweets and negative tweets.
+We wanted to study currently trending and popular hashtags on twitter to understand what peoples feelings are on hot subjects at the moment, as well as visualize what sort of words are heavily used in discussions about them.
+
+The selected hashtags will have to be mined using tools like tweepy, and a free Twitter sentiment corpus like Niek Sanders' dataset or one from Kaggle will be used to train a semantic classifier.
+
+Using libraries like NLTK we will train and use a classifier to study the mined tweets of a handful of currently active hashtags for public opinion, as well as form statistical representations of popular vocabulary within each topic.
+
+The topical popular vocabulary can be visually represented with word clouds, and their relative positivity/negativity compared with histograms for instance.
 
 ### The added value
 
-Social media presence is vital for any modern company or community. Hashtags are in big role in communication on social media. Our Twitter trend analysis gives a tool to get a feeling of the sentiment climate around certain hashtags.
+Social media presence is vital for any modern company or community. Hashtags are in big role in communication at social media. Our Twitter trend analysis gives a tool to get a feeling of the sentiment climate around certain hashtags. That gives individuals and communities an opportunity to check what kind of discussion around certain hashtag is going on and whether the discussion is such that it is beneficial (or not harmful!) to get into that discussion.
+
+Being aware of how "the masses" feel about current topics is valuable in itself, and combined with knowing what words people use to express themselves there you can for example guide PR involvement what to involve yourself in and perhaps how.
+Or at the very least, what not to say publicly! 
+
+## The implementation
+
+### What the finished application does
+
+A hashtag is given as an input for the application. It searches 100 newest tweets with that hashtag in English from Twitter's API. It does sentiment classification of the tweets to two classes: positive tweets and negative tweets.
 
 ## The application under the hood
 
