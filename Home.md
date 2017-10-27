@@ -70,14 +70,18 @@ The trained CNN classifies the tokenised and cleaned tweets from the given dataf
 
 ### Usage of the application
 
-Download the contents of the repository from Github. *Please note: you need to get your own API keys to [Twitter API](https://apps.twitter.com) and store them in credentials.py as following variables: consumer_key, consumer_secret, access_token_key and access_token_secret.*
+Download the contents of the repository from Github. *Please note: you need to get your own API keys to [Twitter API](https://apps.twitter.com) and create a credentials.py file containing following variables with matching keys from twitter: consumer_key, consumer_secret, access_token_key and access_token_secret.*
 
-To install the needed requirements, run at terminal: `sudo pip3 install -r requirements.txt`
+Packages required to run the program can be installed using the included requirements.txt file e.g. `sudo pip3 install -r requirements.txt`
 
-Run at terminal: `python3 main.py process -q hashtag`
+Main entry point to the program is the main.py file which supports two commands: `get` and `process`. `get` retrieves tweets into files for later use and `process` runs the analysis and creates visualizations.  
 
-Hashtag is the hashtag from which you want to search tweets. Write the hashtag without hash sign (#). For instance, to process the default amount (100) of newest tweets from hashtag #datascience, write at terminal:
+Basic syntax for the commands is the following:     
+To run analysis on hashtags: `python3 main.py process -q hashtag1 [hashtag2 ... hashtagN] [-n COUNT]`  
+To store tweets into files: `python3 main.py get hashtag1 [hashtag2 ... hashtagN] [-n COUNT]`  
+To run analysis on files: `python3 main.py process -f file1 [file2 ... fileN]`  
 
+Hashtag is the hashtag from which you want to search tweets. Write the hashtag without hash sign (#). For instance, to process the default number of newest tweets from hashtag #datascience, write at terminal:  
 `python3 main.py process -q datascience`
 
 ## What we learned
