@@ -53,11 +53,11 @@ We reached 85% tweet classification accuracy with our CNN.
 
 ##### Collecting and cleaning tweets
 
-Twitterconnector.py handles the communication with Twitter's API. It uses Tweepy (a Python library) for communication with Twitter's API. After collecting the tweets are preprocessed at tweet_processor.py. Any "clutter" is removed from the tweets. Clutter here means all stopwords, linebreaks, special characters (such as emojis or pictographs), URLs, images or "RT" words (meaning "Retweet"). After the preprocessing the tweets are tokenized and stored in a dataframe.
+The application uses Tweepy (a Python library) for communication with Twitter's API. After collecting the tweets are preprocessed where any "clutter" is removed from the tweets. Clutter here means all stopwords, linebreaks, special characters (such as emojis or pictographs), URLs, images or "RT" words (meaning "Retweet"). After the preprocessing the tweets are tokenized and stored in a dataframe.
 
 ##### Analyzing the tweets and visualizing the results
 
-The trained CNN classifies the tokenised and cleaned tweets from the given dataframe as positive, neutral or negative and stores the data into a new dataframe. Visualizer receives a dictionary of token frequencies from which it forms a word cloud using Python's WordCloud library. Visualizer also receives a dataframe which contains proportions of positive, neutral and negative tweets. It creates a bar chart using matplotlib using the data in the dataframe to show the proportions of good and bad tweets from the selected hashtag. A helper script "tweet_processor.py" handles the required data format changes (e.g. from dataframe to dictionary).
+The trained CNN classifies the tokenised and cleaned tweets from the given dataframe as positive, neutral or negative and stores the data into a new dataframe. Visualizer receives a dictionary of token frequencies from which it forms a word cloud using Python's WordCloud library. Visualizer also receives a dataframe which contains proportions of positive, neutral and negative tweets. It creates a bar chart using matplotlib using the data in the dataframe to show the proportions of good and bad tweets from the selected hashtag.
 
 **Wordcloud**
 
