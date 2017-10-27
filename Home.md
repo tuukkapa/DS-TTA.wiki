@@ -39,7 +39,7 @@ The application uses convolutional neural network for classifying the tweets int
 
 #### 3. Visualising
 
-Visualizer receives a dataframe consisting of tokenised tweets for creating the word cloud. The bar chart is drawn from a dataframe which contains the proportions of positive, neutral and negative tweets from a topic.
+Visualizer receives a dictionary of token frequencies for creating the word cloud. The bar chart is drawn from a dataframe which contains the proportions of positive, neutral and negative tweets from a topic.
 
 ### The application and process under the hood
 
