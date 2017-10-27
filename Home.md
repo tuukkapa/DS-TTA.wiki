@@ -75,7 +75,7 @@ The trained CNN classifies the tokenised and cleaned tweets from the given dataf
 
 ### Usage of the application
 
-Download the contents of the repository from Github.
+Download the contents of the repository from [Github](https://github.com/tuukkapa/DS-TTA).
 
 **Please note**: you need to get your own API keys to [Twitter API](https://apps.twitter.com) and edit the credentials.py file to insert the values to the correct variables: consumer_key, consumer_secret, access_token_key and access_token_secret.
 
