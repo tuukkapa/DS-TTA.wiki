@@ -57,7 +57,7 @@ Twitterconnector.py handles the communication with Twitter's API. It uses Tweepy
 
 ##### Analyzing the tweets and visualizing the results
 
-The trained CNN classifies the tokenised and cleaned tweets from the given dataframe as positive, neutral or negative. Visualizer receives a dictionary of token frequencies from which it forms a word cloud using Python's WordCloud library. Visualizer also receives a dataframe which contains proportions of positive, neutral and negative tweets. It creates a bar chart using matplotlib using the data in the dataframe to show the proportions of good and bad tweets from the selected hashtag.
+The trained CNN classifies the tokenised and cleaned tweets from the given dataframe as positive, neutral or negative and stores the data into a new dataframe. Visualizer receives a dictionary of token frequencies from which it forms a word cloud using Python's WordCloud library. Visualizer also receives a dataframe which contains proportions of positive, neutral and negative tweets. It creates a bar chart using matplotlib using the data in the dataframe to show the proportions of good and bad tweets from the selected hashtag. A helper script "tweet_processor.py" handles the required data format changes (e.g. from dataframe to dictionary).
 
 **Wordcloud**
 
