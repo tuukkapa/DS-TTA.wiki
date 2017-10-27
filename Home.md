@@ -27,7 +27,9 @@ Or at the very least, what not to say publicly!
 
 ### What the finished application does
 
-A hashtag is given as an input for the application. It searches newest tweets with that hashtag in English from Twitter's API. Tweets can be saved into a file for later processing or the tweets can be fed directly to the convolutional neural network for classification. The application does sentiment classification of the tweets to three classes: positive, neutral and negative tweets.
+The functionality is divided into two parts. Part one is collecting tweets from Twitter's API. A hashtag is given as an input for the application. It searches newest tweets with that hashtag in English from Twitter's API. Tweets can be saved into a file (one tweet per row as text) for later processing or the tweets are also accessible as a list for immediate processing.
+
+The another part is processing of tweets. The application uses convolutional neural network for classifying the tweets into three classes: positive, neutral and negative. Input for processing is either from a file (one tweet per row as text) or from a list. 
 
 ### The application and process under the hood
 
