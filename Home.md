@@ -61,7 +61,7 @@ The trained CNN classifies the tokenised and cleaned tweets from the given dataf
 
 ![datascience_cloud](https://user-images.githubusercontent.com/7347109/32104801-9652bfa4-baeb-11e7-8a1d-1c12e4e588e8.png)
 
-**Wordcloud for data science**
+**Wordcloud for #datascience**
 
 ![iotdatascienceresults](https://user-images.githubusercontent.com/7347109/32111970-b8ee5ba0-bb44-11e7-9002-9606e0db5567.png)
 
