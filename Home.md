@@ -74,12 +74,12 @@ Download the contents of the repository from Github.
 
 **Please note**: you need to get your own API keys to [Twitter API](https://apps.twitter.com) and edit the credentials.py file to insert the values to the correct variables: consumer_key, consumer_secret, access_token_key and access_token_secret.
 
-For instance, if your keys are following (following credentials are bogus):
+For instance, if your keys are following (these credentials are bogus):
 
-Consumer key: J43O2JI4O2I
-Consumer secret: 54J3OI5J34IOJ543HHF
-Access token key: 4234324256464-5345GLH35L3H4K54379853
-Access token secret: 5435H34UI5G3LHJ65465FSJFSDIOJ
+* Consumer key: J43O2JI4O2I
+* Consumer secret: 54J3OI5J34IOJ543HHF
+* Access token key: 4234324256464-5345GLH35L3H4K54379853
+* Access token secret: 5435H34UI5G3LHJ65465FSJFSDIOJ
 
 Then the contents of your crendentials.py should look like this:
 ```
