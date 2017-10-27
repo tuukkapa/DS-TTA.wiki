@@ -10,7 +10,7 @@
 
 We wanted to study currently trending and popular hashtags on twitter to understand what peoples feelings are on hot subjects at the moment, as well as visualize what sort of words are heavily used in discussions about them.
 
-The selected hashtags will have to be mined using tools like tweepy, and a free Twitter sentiment corpus like Niek Sanders' dataset or one from Kaggle will be used to train a semantic classifier.
+We selected Python as the language for implementation. The selected hashtags will have to be mined using tools like tweepy, and a free Twitter sentiment corpus like Niek Sanders' dataset or one from Kaggle will be used to train a semantic classifier.
 
 Using libraries like NLTK we will train and use a classifier to study the mined tweets of a handful of currently active hashtags for public opinion, as well as form statistical representations of popular vocabulary within each topic.
 
@@ -66,6 +66,14 @@ Run at terminal: `python3 main.py process -q hashtag`
 Hashtag is the hashtag from which you want to search tweets. Write the hashtag without hash sign (#). For instance, to process the default amount (100) of newest tweets from hashtag #datascience, write at terminal:
 
 `python3 main.py process -q datascience`
+
+## What we learned
+
+Python offers many ready made and useful tools for practically all the requirements which we had during this project.
+
+Connecting to Twitter API was very easy using Tweepy. It was surprising how much "clutter" there was inside tweets, e.g. emojis, pictograms, URL addresses, truncated words etc. All of those needed to be removed from the tweets before feeding the data to the convolutional neural network. Building the convolutional neural network took some effort to get it working correctly.
+
+From the results we learned that if something is discussed using a hashtag, usually the tone of the discussion is quite positive. Even hashtag #trump didn't receive too many negative tweets. Seems like hashtags are more usually used in positive context than negative.
 
 ## Sources
 
