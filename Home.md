@@ -112,7 +112,7 @@ From the results we learned that if something is discussed using a hashtag, usua
 
 The discussion around Spain and Catalonia is very well visible especially with the word clouds. The sentiment of the tweets between Spain and Catalonia were surprisingly similar.
 
-![results](https://user-images.githubusercontent.com/7347109/32104810-9d0e47e6-baeb-11e7-980d-98042ece6d03.png)
+![spaincataloniaresults](https://user-images.githubusercontent.com/7347109/32111853-67ffb96e-bb44-11e7-8f07-b903ecfbb8ca.png)
 
 **Sentiment classification for #spain and #catalonia**
 
