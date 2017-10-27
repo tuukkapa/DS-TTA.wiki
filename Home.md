@@ -53,7 +53,7 @@ We reached 85% tweet classification accuracy with our CNN.
 
 ##### Collecting and cleaning tweets
 
-The application uses Tweepy (a Python library) for communication with Twitter's API. After collecting the tweets are preprocessed where any "clutter" is removed from the tweets. Clutter here means all stopwords, linebreaks, special characters (such as emojis or pictographs), URLs, images or "RT" words (meaning "Retweet"). After the preprocessing the tweets are tokenized and stored in a dataframe.
+The application uses Tweepy (a Python library) for communication with Twitter's API. The collected tweets are preprocessed where any "clutter" is removed from the tweets. Clutter here means all stopwords, linebreaks, special characters (such as emojis or pictographs), URLs, images or "RT" words (meaning "Retweet"). After the preprocessing the tweets are tokenized and stored in a dataframe.
 
 ##### Analyzing the tweets and visualizing the results
 
