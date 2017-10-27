@@ -27,9 +27,19 @@ Or at the very least, what not to say publicly!
 
 ### What the finished application does
 
-The functionality is divided into two parts. Part one is collecting tweets from Twitter's API. A hashtag is given as an input for the application. It searches newest tweets with that hashtag in English from Twitter's API. Tweets can be saved into a file (one tweet per row as text) for later processing or the tweets are also accessible as a list for immediate processing.
+The functionality is divided into three parts.
 
-The another part is processing of tweets. The application uses convolutional neural network for classifying the tweets into three classes: positive, neutral and negative. Input for processing is either from a file (one tweet per row as text) or from a list. 
+#### 1. Collecting tweets from Twitter's API.
+
+A hashtag is given as an input for the application. It searches newest tweets with that hashtag in English from Twitter's API. Tweets can be saved into a file (one tweet per row as text) for later processing or the tweets are also accessible as a list for immediate processing.
+
+#### 2. Processing tweets
+
+The application uses convolutional neural network for classifying the tweets into three classes: positive, neutral and negative. Input for processing is either from a file (one tweet per row as text) or from a list. 
+
+#### 3. Visualising
+
+Visualizer receives a dataframe consisting of tokenised tweets for creating the word cloud. The bar chart is drawn from a dataframe which contains the proportions of positive, neutral and negative tweets from a topic.
 
 ### The application and process under the hood
 
