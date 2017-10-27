@@ -18,7 +18,7 @@ The topical popular vocabulary can be visually represented with word clouds, and
 
 ### The added value
 
-Social media presence is vital for any modern company or community. Hashtags are in big role in communication at social media. Our Twitter trend analysis gives a tool to get a feeling of the sentiment climate around certain hashtags. That gives individuals and communities an opportunity to check what kind of discussion around certain hashtag is going on and whether the discussion is such that it is beneficial (or not harmful!) to get into that discussion.
+Social media presence is vital for any modern company or community. Hashtags are in big role in communication at social media. Our Twitter trend analysis gives for instance a data scientist (either from a company or community, or individual) a tool to get a feeling of the sentiment climate around certain hashtags. That gives individuals and communities an opportunity to check what kind of discussion around certain hashtag is going on and whether the discussion is such that it is beneficial (or not harmful!) to get into that discussion.
 
 Being aware of how "the masses" feel about current topics is valuable in itself, and combined with knowing what words people use to express themselves there you can for example guide PR involvement what to involve yourself in and perhaps how.
 Or at the very least, what not to say publicly! 
