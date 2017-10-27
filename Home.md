@@ -21,7 +21,7 @@ The topical popular vocabulary can be visually represented with word clouds, and
 Social media presence is vital for any modern company or community. Hashtags are in big role in communication at social media. Our Twitter trend analysis gives a tool to get a feeling of the sentiment climate around certain hashtags. The tool can be used for instance by a data scientist, either an individual or a company or community representative. It gives individuals and communities an opportunity to check what kind of discussion around certain hashtag is going on and whether the discussion is such that it is beneficial (or not harmful!) to get into that discussion.
 
 Being aware of how "the masses" feel about current topics is valuable in itself, and combined with knowing what words people use to express themselves there you can for example guide PR involvement what to involve yourself in and perhaps how.
-Or at the very least, what not to say publicly! 
+Or at the very least, what not to say publicly! The word clouds also help find topics which seem to be related. For instance from Spain's word cloud one can see topics like "Catalonia" or "vote".
 
 ## The implementation
 
@@ -59,13 +59,13 @@ The application uses Tweepy (a Python library) for communication with Twitter's 
 
 The trained CNN classifies the tokenised and cleaned tweets from the given dataframe as positive, neutral or negative and stores the data into a new dataframe. Visualizer receives a dictionary of token frequencies from which it forms a word cloud using Python's WordCloud library. Visualizer also receives a dataframe which contains proportions of positive, neutral and negative tweets. It creates a bar chart using matplotlib using the data in the dataframe to show the proportions of good and bad tweets from the selected hashtag.
 
-**Wordcloud**
+**Wordcloud for data science**
 
 ![datascience_cloud](https://user-images.githubusercontent.com/7347109/32104801-9652bfa4-baeb-11e7-8a1d-1c12e4e588e8.png)
 
-**Bar chart**
+**Bar chart showing sentiment classification for datascience and iot**
 
-![results](https://user-images.githubusercontent.com/7347109/32067407-c81157c2-ba8b-11e7-8432-ed93988ae74d.png)
+![results](https://user-images.githubusercontent.com/7347109/32105559-90673d68-bb31-11e7-9280-d392e4ac2374.png)
 
 ### Usage of the application
 
@@ -87,7 +87,19 @@ Connecting to Twitter API was very easy using Tweepy. It was surprising how much
 
 ### From the results
 
-From the results we learned that if something is discussed using a hashtag, usually the tone of the discussion is quite positive. Even hashtag #trump didn't receive too many negative tweets. Seems like hashtags are more usually used in positive context than negative.
+From the results we learned that if something is discussed using a hashtag, usually the tone of the discussion is quite positive. Even hashtag #trump or #putin didn't receive too many negative tweets. Seems like hashtags are more usually used in positive context than negative.
+
+**Bar chart of sentiment  classification for #trump and #putin**
+
+![results2](https://user-images.githubusercontent.com/7347109/32105569-98950376-bb31-11e7-8ddd-428d52e77bdc.png)
+
+**Word cloud for #putin**
+
+![putin_cloud](https://user-images.githubusercontent.com/7347109/32105598-af6cd89e-bb31-11e7-99b1-d36c44c84e1b.png)
+
+**Word cloud for #trump**
+
+![trump_cloud](https://user-images.githubusercontent.com/7347109/32105599-b2be2f52-bb31-11e7-88c5-bb288685a7cd.png)
 
 The discussion around Spain and Catalonia is very well visible especially with the word clouds. The sentiment of the tweets between Spain and Catalonia were surprisingly similar.
 
