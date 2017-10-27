@@ -25,7 +25,7 @@ Or at the very least, what not to say publicly!
 
 ## The implementation
 
-### What the finished application does
+### Functionality of the application
 
 The functionality is divided into three parts.
 
