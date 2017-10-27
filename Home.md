@@ -42,12 +42,17 @@ Visualizer creates a word cloud from the words in tweets. Visualizer creates als
 ### The application and process under the hood
 
 The application consists of Python scripts. Source code can be found from [Github](https://github.com/tuukkapa/DS-TTA).
+#### The architecture
+
+We decided to build a 1-dimensional Convolutional Neural Network with Word2Vec embeddings as a classifier. This seemed the most interesting and proved surprisingly challenging to get to work. Firstly we built the word vector space with gensims Word2Vec, and then the challenging part was feeding the tweets in this format to the CNN. We had a temporary solution with a simple ANN that had a test and validation accuracy of 79%. Converting the tweets to indexed sequences of Word2Vec vectors and using an embedding matrix we managed to feed the data into a CNN which improved the test/validation accuracy to about 85% on the dataset. That is a very good result when considering that people can agree with eachother on a tweets pos/neg sentiment only between 70-90% of the time. We added a neutral class that is whenever the classifier is unsure (0.35-0.65). This is however not a true neutral class, and more directly means uncertainty.
+
+#### Dataset preprocessing
+
+We used a sentiment analysis dataset collected from Ibrahim Naji's blog (Ibrahim Naji, 22.9.2012, para. 4). That dataset contains 1 578 627 classified tweets. The tweets in that dataset are marked as 1 for positive sentiment and 0 for negative sentiment. We only needed the tweet strings and the sentiment label and discarded the rest. 
+We removed emojis, hashtags, and similar unhelpful things from the training tweets. We did NOT however remove such stop-words as and/or and so on. Nor did we remove instances of URLS, @user, and emails. We substituted these with the tokens URL_ADDRESS, AT_USER, and EMAIL_ADDRESS as we thought they play a role in sentence structure. The tweets were also tokenized and converted to vectors with Word2Vec.
 
 #### Training the Convolutional Neural Network
-
-A convolutional neural network (CNN) is trained to classify tweets as "positive" or "negative". For the training we used a sentiment analysis dataset collected from Ibrahim Naji's blog (Ibrahim Naji, 22.9.2012, para. 4). That dataset contains 1 578 627 classified tweets. The tweets in that dataset are marked as 1 for positive sentiment and 0 for negative sentiment.
-
-We reached 85% tweet classification accuracy with our CNN.
+The CNN was then trained by being fed this training data, using 80% as training data, 10% as validation and 10% as test data. After iteratively from a small network making changes and arriving at a good enough architecture, GridSearchCV was used to tune the hyper-parameters. This means grid searching a parameter table and using K-Fold Cross Validation on each setup to determine the best one. Further tuning can improve the performance but realistically augmenting the training data among other things would be more beneficial at this point.
 
 #### Classifying tweets
 
@@ -97,6 +102,7 @@ Basic syntax for the commands is the following:
 To run analysis on hashtags: `python3 main.py process -q hashtag1 [hashtag2 ... hashtagN] [-n COUNT]`  
 To store tweets into files: `python3 main.py get hashtag1 [hashtag2 ... hashtagN] [-n COUNT]`  
 To run analysis on files: `python3 main.py process -f file1 [file2 ... fileN]`  
+To input custom messages to the classifier: `python3 main.py interactive`  
 
 Result images are stored into the directory called "results". If you save tweets into files, you can find those under "tweets" directory.
 
