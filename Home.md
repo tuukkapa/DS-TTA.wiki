@@ -72,7 +72,7 @@ The trained CNN classifies the tokenised and cleaned tweets from the given dataf
 
 Download the contents of the repository from Github. *Please note: you need to get your own API keys to [Twitter API](https://apps.twitter.com) and store them in credentials.py as following variables: consumer_key, consumer_secret, access_token_key and access_token_secret.*
 
-To install the needed requirements, run at terminal: `sudo pip3 install -r requirements.txt´
+To install the needed requirements, run at terminal: `sudo pip3 install -r requirements.txt`
 
 Run at terminal: `python3 main.py process -q hashtag`
 
