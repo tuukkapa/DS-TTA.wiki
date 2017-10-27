@@ -96,6 +96,8 @@ Connecting to Twitter API was very easy using Tweepy. It was surprising how much
 
 ### From the results
 
+#### Trump and Putin
+
 From the results we learned that if something is discussed using a hashtag, usually the tone of the discussion is quite positive. Even hashtag #trump or #putin didn't receive too many negative tweets. Seems like hashtags are more usually used in positive context than negative.
 
 ![putin_cloud](https://user-images.githubusercontent.com/7347109/32112071-f0d6b364-bb44-11e7-8d12-8f4790db4987.png)
@@ -109,6 +111,8 @@ From the results we learned that if something is discussed using a hashtag, usua
 ![trumpputinresults](https://user-images.githubusercontent.com/7347109/32112052-e54132b8-bb44-11e7-90c1-42f588bd6600.png)
 
 **Bar chart showing sentiment classification for #trump and #putin**
+
+#### Spain and Catalonia
 
 The discussion around Spain and Catalonia is very well visible especially with the word clouds. The sentiment of the tweets between Spain and Catalonia were surprisingly similar.
 
