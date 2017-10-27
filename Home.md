@@ -59,13 +59,14 @@ The application uses Tweepy (a Python library) for communication with Twitter's 
 
 The trained CNN classifies the tokenised and cleaned tweets from the given dataframe as positive, neutral or negative and stores the data into a new dataframe. Visualizer receives a dictionary of token frequencies from which it forms a word cloud using Python's WordCloud library. Visualizer also receives a dataframe which contains proportions of positive, neutral and negative tweets. It creates a bar chart using matplotlib using the data in the dataframe to show the proportions of good and bad tweets from the selected hashtag.
 
+![datascience_cloud](https://user-images.githubusercontent.com/7347109/32104801-9652bfa4-baeb-11e7-8a1d-1c12e4e588e8.png)
+
 **Wordcloud for data science**
 
-![datascience_cloud](https://user-images.githubusercontent.com/7347109/32104801-9652bfa4-baeb-11e7-8a1d-1c12e4e588e8.png)
+![results](https://user-images.githubusercontent.com/7347109/32105559-90673d68-bb31-11e7-9280-d392e4ac2374.png)
 
 **Bar chart showing sentiment classification for datascience and iot**
 
-![results](https://user-images.githubusercontent.com/7347109/32105559-90673d68-bb31-11e7-9280-d392e4ac2374.png)
 
 ### Usage of the application
 
@@ -89,29 +90,31 @@ Connecting to Twitter API was very easy using Tweepy. It was surprising how much
 
 From the results we learned that if something is discussed using a hashtag, usually the tone of the discussion is quite positive. Even hashtag #trump or #putin didn't receive too many negative tweets. Seems like hashtags are more usually used in positive context than negative.
 
-**Bar chart of sentiment  classification for #trump and #putin**
-
 ![results2](https://user-images.githubusercontent.com/7347109/32105569-98950376-bb31-11e7-8ddd-428d52e77bdc.png)
 
-**Word cloud for #putin**
+**Bar chart of sentiment  classification for #trump and #putin**
 
 ![putin_cloud](https://user-images.githubusercontent.com/7347109/32105598-af6cd89e-bb31-11e7-99b1-d36c44c84e1b.png)
 
-**Word cloud for #trump**
+**Word cloud for #putin**
 
 ![trump_cloud](https://user-images.githubusercontent.com/7347109/32105599-b2be2f52-bb31-11e7-88c5-bb288685a7cd.png)
+
+**Word cloud for #trump**
 
 The discussion around Spain and Catalonia is very well visible especially with the word clouds. The sentiment of the tweets between Spain and Catalonia were surprisingly similar.
 
 ![results](https://user-images.githubusercontent.com/7347109/32104810-9d0e47e6-baeb-11e7-980d-98042ece6d03.png)
 
-**Word cloud for Spain**
+**Sentiment classification for #spain and #catalonia**
 
 ![spain_cloud](https://user-images.githubusercontent.com/7347109/32104803-98cdd840-baeb-11e7-94a1-a56b743c16d1.png)
 
-**Word cloud for Catalonia**
+**Word cloud for Spain**
 
 ![catalonia_cloud](https://user-images.githubusercontent.com/7347109/32104805-9a871750-baeb-11e7-8707-ac4e72c1ba80.png)
+
+**Word cloud for Catalonia**
 
 ## Sources
 
