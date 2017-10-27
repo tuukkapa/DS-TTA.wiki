@@ -37,7 +37,7 @@ The application classifies the tweets into three classes: positive, neutral and 
 
 #### 3. Visualising
 
-Visualizer creates a word cloud from the words in tweets. Visualizer creates also a bar chart which contains the proportions of positive, neutral and negative tweets from a topic.
+Visualizer creates a word cloud from the words in tweets. Visualizer creates also a bar chart which contains the proportions of positive, neutral and negative tweets from a topic. The results are saved as png files.
 
 ### The application and process under the hood
 
