@@ -25,21 +25,19 @@ Or at the very least, what not to say publicly!
 
 ## The implementation
 
-### Functionality of the application
+### Functionality of the application shortly
 
-The functionality is divided into three parts.
-
-#### 1. Collecting tweets from Twitter's API.
+#### 1. Collecting tweets from Twitter's API
 
 A hashtag is given as an input for the application. It searches newest tweets with that hashtag in English from Twitter's API. Tweets can be saved into a file (one tweet per row as text) for later processing or the tweets are also accessible as a list for immediate processing.
 
 #### 2. Processing tweets
 
-The application uses convolutional neural network for classifying the tweets into three classes: positive, neutral and negative. Input for processing is either from a file (one tweet per row as text) or from a list. 
+The application classifies the tweets into three classes: positive, neutral and negative. Input for processing is either from a file (one tweet per row as text) or from a list. 
 
 #### 3. Visualising
 
-Visualizer receives a dictionary of token frequencies for creating the word cloud. The bar chart is drawn from a dataframe which contains the proportions of positive, neutral and negative tweets from a topic.
+Visualizer creates a word cloud from the words in tweets. The drawn bar chart contains the proportions of positive, neutral and negative tweets from a topic.
 
 ### The application and process under the hood
 
@@ -53,13 +51,13 @@ We reached 85% tweet classification accuracy with our CNN.
 
 #### Classifying tweets
 
-##### Fetching and cleaning tweets
+##### Collecting and cleaning tweets
 
-We use tweepy for connecting to Twitter's API and collecting the raw tweet texts. After fetching the tweets any clutter is removed from the tweets. Clutter here means all stopwords, linebreaks, special characters (such as emojis or pictographs), URLs, images or "RT" words (meaning "Retweet"). After the preprocessing the tweets are tokenized and stored in a dataframe.
+Twitterconnector.py handles the communication with Twitter's API. It uses Tweepy (a Python library) for communication with Twitter's API. After collecting the tweets are preprocessed at tweet_processor.py. Any "clutter" is removed from the tweets. Clutter here means all stopwords, linebreaks, special characters (such as emojis or pictographs), URLs, images or "RT" words (meaning "Retweet"). After the preprocessing the tweets are tokenized and stored in a dataframe.
 
 ##### Analyzing the tweets and visualizing the results
 
-The trained CNN classifies the tweets from the given dataframe as positive or negative. Visualizer forms a wordcloud from the words in tweets. It also creates a bar chart to show the proportions of good and bad tweets from the selected hashtag.
+The trained CNN classifies the tokenised and cleaned tweets from the given dataframe as positive, neutral or negative. Visualizer forms a wordcloud from the words in tweets. It also creates a bar chart to show the proportions of good and bad tweets from the selected hashtag.
 
 **Wordcloud**
 
