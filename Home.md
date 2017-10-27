@@ -8,9 +8,9 @@
 
 ## Project plan
 
-We wanted to study currently trending and popular hashtags on twitter to understand what peoples feelings are on hot subjects at the moment, as well as visualize what sort of words are heavily used in discussions about them.
+We wanted to study currently trending and popular hashtags on twitter to understand what people's feelings are on hot subjects at the moment, as well as visualize what sort of words are heavily used in discussions about them.
 
-We selected Python as the language for implementation. The selected hashtags will have to be mined using tools like tweepy, and a free Twitter sentiment corpus like Niek Sanders' dataset or one from Kaggle will be used to train a semantic classifier.
+The selected hashtags will have to be mined using tools like tweepy, and a free Twitter sentiment corpus like Niek Sanders' dataset or one from Kaggle will be used to train a semantic classifier.
 
 Using libraries like NLTK we will train and use a classifier to study the mined tweets of a handful of currently active hashtags for public opinion, as well as form statistical representations of popular vocabulary within each topic.
 
@@ -29,7 +29,7 @@ Or at the very least, what not to say publicly!
 
 #### 1. Collecting tweets from Twitter's API
 
-A hashtag is given as an input for the application. It searches newest tweets with that hashtag in English from Twitter's API. Tweets can be saved into a file (one tweet per row as text) for later processing or the tweets are also accessible as a list for immediate processing.
+A hashtag is given as an input for the application. It searches newest tweets in English with the given hashtag from Twitter's API. Tweets can be saved into a file (one tweet per row as text) for later processing or the tweets are also accessible as a list for immediate processing.
 
 #### 2. Processing tweets
 
@@ -37,11 +37,11 @@ The application classifies the tweets into three classes: positive, neutral and 
 
 #### 3. Visualising
 
-Visualizer creates a word cloud from the words in tweets. The drawn bar chart contains the proportions of positive, neutral and negative tweets from a topic.
+Visualizer creates a word cloud from the words in tweets. Visualizer creates also a bar chart which contains the proportions of positive, neutral and negative tweets from a topic.
 
 ### The application and process under the hood
 
-Source code can be found from [Github](https://github.com/tuukkapa/DS-TTA).
+The application consists of Python scripts. Source code can be found from [Github](https://github.com/tuukkapa/DS-TTA).
 
 #### Training the Convolutional Neural Network
 
@@ -57,7 +57,7 @@ Twitterconnector.py handles the communication with Twitter's API. It uses Tweepy
 
 ##### Analyzing the tweets and visualizing the results
 
-The trained CNN classifies the tokenised and cleaned tweets from the given dataframe as positive, neutral or negative. Visualizer forms a wordcloud from the words in tweets. It also creates a bar chart to show the proportions of good and bad tweets from the selected hashtag.
+The trained CNN classifies the tokenised and cleaned tweets from the given dataframe as positive, neutral or negative. Visualizer receives a dictionary of token frequencies from which it forms a word cloud using Python's WordCloud library. Visualizer also receives a dataframe which contains proportions of positive, neutral and negative tweets. It creates a bar chart using matplotlib using the data in the dataframe to show the proportions of good and bad tweets from the selected hashtag.
 
 **Wordcloud**
 
