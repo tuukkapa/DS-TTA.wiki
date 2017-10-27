@@ -81,7 +81,7 @@ Hashtag is the hashtag from which you want to search tweets. Write the hashtag w
 
 Python offers many ready made and useful tools for practically all the requirements which we had during this project.
 
-Connecting to Twitter API was very easy using Tweepy. It was surprising how much "clutter" there was inside tweets, e.g. emojis, pictograms, URL addresses, truncated words etc. All of those needed to be removed from the tweets before feeding the data to the convolutional neural network. Building the convolutional neural network took some effort to get it working correctly.
+Connecting to Twitter API was very easy using Tweepy. It was surprising how much "clutter" there was inside tweets, e.g. line breaks, emojis, pictograms, URL addresses, truncated words etc. All of those needed to be removed from the tweets before feeding the data to the convolutional neural network. Building the convolutional neural network took some effort to get it working correctly.
 
 From the results we learned that if something is discussed using a hashtag, usually the tone of the discussion is quite positive. Even hashtag #trump didn't receive too many negative tweets. Seems like hashtags are more usually used in positive context than negative.
 
