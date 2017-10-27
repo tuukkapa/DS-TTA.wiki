@@ -81,7 +81,7 @@ To run analysis on hashtags: `python3 main.py process -q hashtag1 [hashtag2 ... 
 To store tweets into files: `python3 main.py get hashtag1 [hashtag2 ... hashtagN] [-n COUNT]`  
 To run analysis on files: `python3 main.py process -f file1 [file2 ... fileN]`  
 
-Result images are stored into the directory called "Results". If you save tweets into files, you can find those under "Tweets" directory.
+Result images are stored into the directory called "results". If you save tweets into files, you can find those under "tweets" directory.
 
 Hashtag is the hashtag from which you want to search tweets. Write the hashtag without hash sign (#). For instance, to process the default number of newest tweets from hashtag #datascience, write at terminal:  
 `python3 main.py process -q datascience`
