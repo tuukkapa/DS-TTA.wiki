@@ -63,7 +63,7 @@ The trained CNN classifies the tokenised and cleaned tweets from the given dataf
 
 **Wordcloud for data science**
 
-![results](https://user-images.githubusercontent.com/7347109/32105559-90673d68-bb31-11e7-9280-d392e4ac2374.png)
+![iotdatascienceresults](https://user-images.githubusercontent.com/7347109/32111970-b8ee5ba0-bb44-11e7-9002-9606e0db5567.png)
 
 **Bar chart showing sentiment classification for datascience and iot**
 
@@ -102,11 +102,11 @@ From the results we learned that if something is discussed using a hashtag, usua
 
 **Word cloud for #putin**
 
-![trump_cloud](https://user-images.githubusercontent.com/7347109/32105599-b2be2f52-bb31-11e7-88c5-bb288685a7cd.png)
+![putin_cloud](https://user-images.githubusercontent.com/7347109/32112071-f0d6b364-bb44-11e7-8d12-8f4790db4987.png)
 
 **Word cloud for #trump**
 
-![results2](https://user-images.githubusercontent.com/7347109/32105569-98950376-bb31-11e7-8ddd-428d52e77bdc.png)
+![trump_cloud](https://user-images.githubusercontent.com/7347109/32112069-ef32f37e-bb44-11e7-880c-4e1695e0de1c.png)
 
 **Bar chart showing sentiment classification for #trump and #putin**
 
