@@ -27,25 +27,25 @@ Or at the very least, what not to say publicly!
 
 ### What the finished application does
 
-A hashtag is given as an input for the application. It searches 100 newest tweets with that hashtag in English from Twitter's API. It does sentiment classification of the tweets to two classes: positive tweets and negative tweets.
+A hashtag is given as an input for the application. It searches by default 300 newest tweets with that hashtag in English from Twitter's API. It does sentiment classification of the tweets to two classes: positive tweets and negative tweets.
 
-## The application under the hood
+### The application and process under the hood
 
 Source code can be found from [Github](https://github.com/tuukkapa/DS-TTA).
 
-### Training the Convolutional Neural Network
+#### Training the Convolutional Neural Network
 
 A convolutional neural network (CNN) is trained to classify tweets as "positive" or "negative". For the training we used a sentiment analysis dataset collected from Ibrahim Naji's blog (Ibrahim Naji, 22.9.2012, para. 4). That dataset contains 1 578 627 classified tweets. The tweets in that dataset are marked as 1 for positive sentiment and 0 for negative sentiment.
 
 We reached 85% tweet classification accuracy with our CNN.
 
-### Classifying tweets
+#### Classifying tweets
 
-#### Fetching and cleaning tweets
+##### Fetching and cleaning tweets
 
 We use tweepy for connecting to Twitter's API and collecting the raw tweet texts. After fetching the tweets any clutter is removed from the tweets. Clutter here means all stopwords, linebreaks, special characters (such as emojis or pictographs), URLs, images or "RT" words (meaning "Retweet"). After the preprocessing the tweets are tokenized and stored in a dataframe.
 
-#### Analyzing the tweets and visualizing the results
+##### Analyzing the tweets and visualizing the results
 
 The trained CNN classifies the tweets from the given dataframe as positive or negative. Visualizer forms a wordcloud from the words in tweets. It also creates a bar chart to show the proportions of good and bad tweets from the selected hashtag.
 
